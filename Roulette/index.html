@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Secret Santa</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Exo+2:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+
+  <section id="setup">
+    <div class="row">
+      <input id="name" type="text" placeholder="Un prénom (ou plusieurs séparés par une virgule)" autocomplete="off" enterkeyhint="done">
+      <button id="add" type="button">Ajouter</button>
+    </div>
+    <div class="chips" id="chips"></div>
+    <p class="hint" id="count"></p>
+    <button class="primary" id="validate" type="button" disabled>Valider la liste</button>
+    <button class="ghost" id="clear" type="button">Tout effacer</button>
+  </section>
+
+  <section id="draw" class="hide">
+    <p class="sub">Appuyez sur le bouton : les prénoms restent cachés pendant le défilement.</p>
+    <div class="wheel" aria-live="polite">
+      <div class="strip" id="strip"></div>
+      <div class="fade t"></div><div class="fade b"></div>
+    </div>
+    <p class="status" id="status"></p>
+    <button class="primary" id="spin" type="button">Piocher un prénom</button>
+    <button class="primary hide" id="next" type="button" style="background:var(--ink);color:var(--bg)">Suivant (cacher le prénom)</button>
+    <button class="ghost" id="edit" type="button">Modifier la liste</button>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
